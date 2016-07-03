@@ -3,7 +3,7 @@
 * PHP5 (working on porting to PHP7).
 * MySQL version 5.6. 
     * phpMyAdmin (Highly Recommended)
-* Apache (latest)  
+* Apache2 (latest)  
 
 # Install
 1. Create a MySQL database.
