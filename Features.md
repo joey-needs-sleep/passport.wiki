@@ -22,7 +22,7 @@
 
 ## The Study Hall Teacher Panel  
 
-* Teachers can easily view a list of students leaving their Study Hall by using the teacher panel.
+* Teachers can easily view a list of students leaving their Study Hall by using the teacher panel.  Search by email.  (Currently a bit wonky in chrome, but it still works.)
     * `www.example.com/teacher/`  
 * A modified file of the add teacher page found in the admin console is included that allows for the teachers to add themselves to the list at the beginning of the semester. 
     * `www.example.com/teacher/signup/`  
