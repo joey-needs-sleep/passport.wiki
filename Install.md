@@ -5,6 +5,16 @@
     * phpMyAdmin (Highly Recommended)
 * Apache2 (latest)  
 
+# Download 
+ [Download Page](https://github.com/poster983/passr/releases)  
+### What version should I use?  
+The version number placement (v1.2.3) is important. MAJOR.MINOR.PATCH is what it translates to.  
+* MAJOR means that this version is NOT backwards compatible with older versions. A MAJOR update will only come out during the summer and winter breaks.  
+* MINOR will include new features that are backwards compatible with older versions and the data.   
+* PATCH includes minor bug fixes.
+
+PLEASE use the latest patch 
+
 # Install
 1. Create a MySQL database.
 2. Go to `/config.php` and change the MySQL login values to the correct ones.  
