@@ -1,0 +1,28 @@
+# Feature list 
+
+## The Pass form  
+* Flexible pass requesting form  
+    * The interface uses [Materialize](http://materializecss.com/)  
+* Easy Installer  
+* Responsive interface  
+* Kiosk Mode  
+
+## The Admin Console  
+
+* Easy to use Admin Console 
+    * `www.example.com/admin/`  
+* Ability to limit the number of requested passes (per day & per period & per department)  
+* Printable sign in sheet  
+* Teacher view with Role call functionality.  
+*  "Quick Glance" charts on admin home page.  
+    * To edit charts or add new ones, please see [Chart.js Docs](http://www.chartjs.org/docs/)  
+* Admins can blackout dates and periods when they are not available.  
+* Per department message board for announcements  
+* The ability to create new teacher entries and then have them automatically show up in the proper period tab.
+
+## The Study Hall Teacher Panel  
+
+* Teachers can easily view a list of students leaving their Study Hall by using the teacher panel.
+    * `www.example.com/teacher/`  
+* A modified file of the add teacher page found in the admin console is included that allows for the teachers to add themselves to the list at the beginning of the semester. 
+    * `www.example.com/teacher/signup/`  
