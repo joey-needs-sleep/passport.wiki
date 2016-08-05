@@ -6,6 +6,7 @@
 * Easy Installer  
 * Responsive interface  
 * Kiosk Mode  
+* Optional feedback form  
 
 ## The Admin Console  
 
