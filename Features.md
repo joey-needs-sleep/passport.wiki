@@ -7,6 +7,7 @@
 * Responsive interface  
 * Kiosk Mode  
 * Optional feedback form  
+* Passr can block sign-ups automatically like on weekends or after normal school hours. 
 
 ## The Admin Console  
 
