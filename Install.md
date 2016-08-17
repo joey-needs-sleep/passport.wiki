@@ -18,5 +18,5 @@ PLEASE use the latest patch
 # Install
 1. Create a MySQL database.
 2. Go to `/config.php` and change the MySQL login values to the correct ones.  
-3. Point your browser to `/install/` and follow the instructions.  
-4. Profit. 
+3. Change `$devDebugEchoToggle = 0;` in `/config.php` in order to disable debug echos. (Error echos will still display) (optional)  
+3. Point your browser to `/install/` and follow the instructions. 
