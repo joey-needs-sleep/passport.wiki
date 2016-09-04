@@ -1,8 +1,9 @@
 # Prerequisites  
 * Ubuntu Server 16.04 LTS or a Windows server capable of running WAMP.
-* PHP5 (working on porting to PHP7).
+* PHP5 (working on porting to PHP7).  
 * MySQL version 5.6. 
     * phpMyAdmin (Highly Recommended)
+    * MySQL Native Driver for PHP  
 * Apache2 (latest)  
 * FTP (optional) 
 
