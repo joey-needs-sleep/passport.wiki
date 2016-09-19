@@ -1,6 +1,6 @@
 # Prerequisites  
 * Ubuntu Server 16.04 LTS or a Windows server capable of running WAMP.
-* PHP 5.6.25 (working on porting to PHP7).  
+* At least PHP 5.3 but higher is better. (working on porting to PHP7).  
 * MySQL version 5.6. 
     * phpMyAdmin (Highly Recommended)
     * MySQL Native Driver for PHP  
@@ -21,4 +21,5 @@ PLEASE use the latest patch
 1. Create a MySQL database.
 2. Go to `/config.php` and change the MySQL login values to the correct ones.  
 3. Change `$devDebugEchoToggle = 0;` in `/config.php` in order to disable debug echos. (Error echos will still display) (optional)  
-3. Point your browser to `/install/` and follow the instructions. 
+4. Change `$defaultTeacherPassword` to the password of your choice.  
+5. Point your browser to `/install/` and follow the instructions. 
