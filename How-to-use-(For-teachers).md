@@ -1,12 +1,12 @@
 # NOTE!!  
-We will be using `www.example.org` as the root domain.  Please substitute `example` with your school's domain name.
+We will be using `www.example.org` as the root domain.  Please substitute `example` with your school's domain name. For example, if your school's homepage is `www.hogwarts.edu`, and the wiki tells you to go to `www.example.org/passport/teacher`, then you will interpret that as `www.hogwarts.edu/passport/teacher`  
   
 # Intro  
 Passport is very easy to use.  However, this page should answer any questions you may have.  
 
 # How to use passport    
 ## First Login  
-1. Point your browser to `www.example.org/passport`
+1. Point your browser to `www.example.org/passport/teacher`
 2. Enter your email.  Probably like: `{firstName}.{lastName}@example.org`
 3. Enter `teacher` as your password.  
 4. Click on `Log In`  
@@ -22,7 +22,7 @@ Passport is very easy to use.  However, this page should answer any questions yo
 ## How to use the dashboard  
 ### Login  
 
-1. Point your browser to `www.example.org/passport`
+1. Point your browser to `www.example.org/passport/teacher`
 2. Enter your email.  Probably like: `{firstName}.{lastName}@example.org`
 3. Enter your password.  
 4. Click on `Log In` 
