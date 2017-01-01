@@ -13,6 +13,7 @@
 * "unknown error": 1111
 * "wrong credentials": 2401
 * "Already Authenticated": 5001
+* "Duplicate Passes": 5002
 * "Debug Code": 6001
 * "Successful Transaction": 7001
 * "Limit Reached": 8001
