@@ -1,17 +1,17 @@
-internal error/info codes:
-1xxx: Generic errors
-2xxx: cred errors
-3xxx: processing errors
-5xxx: user error codes
-6xxx: generic info codes
-7xxx: success info codes
-8xxx: warning info codes
+# internal error/info codes
+* 1xxx: Generic errors
+* 2xxx: cred errors
+* 3xxx: processing errors
+* 5xxx: user error codes
+* 6xxx: generic info codes
+* 7xxx: success info codes
+* 8xxx: warning info codes
 
+***
 
-
-"AJAX Error": 1001
-"unknown error": 1111
-"wrong credentials": 2401
-"Already Authenticated": 5001
-"Debug Code": 6001
-"Successful Transaction": 7001
+* "AJAX Error": 1001
+* "unknown error": 1111
+* "wrong credentials": 2401
+* "Already Authenticated": 5001
+* "Debug Code": 6001
+* "Successful Transaction": 7001
