@@ -1,1 +1,0 @@
-* [Error Codes](https://github.com/poster983/passport/wiki/Error-Codes)
