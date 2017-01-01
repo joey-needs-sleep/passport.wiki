@@ -15,3 +15,4 @@
 * "Already Authenticated": 5001
 * "Debug Code": 6001
 * "Successful Transaction": 7001
+* "Limit Reached": 8001
