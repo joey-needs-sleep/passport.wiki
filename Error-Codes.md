@@ -12,6 +12,7 @@
 * "AJAX Error": 1001
 * "unknown error": 1111
 * "wrong credentials": 2401
+* "Database Error": 3001  
 * "Already Authenticated": 5001
 * "Duplicate Passes": 5002
 * "Debug Code": 6001
