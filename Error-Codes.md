@@ -19,3 +19,4 @@
 * "Debug Code": 6001
 * "Successful Transaction": 7001
 * "Limit Reached": 8001
+* "Nothing Changed": 8002  
