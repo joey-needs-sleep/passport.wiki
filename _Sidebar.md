@@ -5,7 +5,7 @@
 
 
 ## Manuels:  
-[Student Manual](https://github.com/poster983/passport/wiki/Request-A-Pass---Students)
+[Student Manual](https://github.com/poster983/passport/wiki/Student-Manual)  
 [Teacher Manuel](https://github.com/poster983/passport/wiki/How-to-use-(For-teachers))  
 
 ## Setup 
