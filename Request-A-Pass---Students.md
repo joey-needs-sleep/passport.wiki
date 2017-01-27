@@ -1,0 +1,38 @@
+# How To Request a Pass
+
+
+***
+
+First, log in to Passport by going to http://www.example.com/passport/. Enter your email address and existing password. If this is the first time you have used Passport this semester, please see the document “Existing Students—Update Account”. If you do not have a Passport account yet, please see the document “New Students—Create an Account.”  
+
+### PICTURE HERE
+
+ 
+Once logged in, choose the department you wish to visit from the first drop down and correctly indicate your reason for coming if requested by the department.   
+
+### PICTURE
+
+If Applicable, choose the reason you are coming.
+
+### picture 
+
+Next, choose the day you wish to come. 
+
+### picture
+Next, click the “Submit Pass” button. You should then see the following message:
+
+### picture 
+
+You have now successfully requested a pass! Go to your study hall as usual on the day of your pass and check in with your study hall teacher. They must release you in the Passport system before you will be able to check in at the kiosk in the LC. Once they have indicated you have been released in the system, go to the LC, and at the front desk there will be a few computers set up as kiosks for check in. You will use your student ID to check in, so make sure you know it!
+Once you reach the library, you will enter your student ID on the Student Sign In page and click the green arrow or "enter".
+
+### picture 
+
+If you have properly followed all the procedures, you will get the following screen:
+
+#picture 
+
+
+Once you see that screen you may proceed to your destination in the LC. 
+
+
