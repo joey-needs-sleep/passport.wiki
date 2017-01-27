@@ -10,27 +10,25 @@ First, log in to Passport by going to http://www.example.com/passport/. Enter yo
  
 Once logged in, choose the department you wish to visit from the first drop down and correctly indicate your reason for coming if requested by the department.   
 
-### PICTURE
+![Dep Choose](https://github.com/poster983/passport/blob/gh-pages/images/studep.png?raw=true)
 
-If Applicable, choose the reason you are coming.
-
-### picture 
+If Applicable, choose the reason you are coming.  
 
 Next, choose the day you wish to come. 
 
-### picture
+![Day to come](https://github.com/poster983/passport/blob/gh-pages/images/studay.png?raw=true)
 Next, click the “Submit Pass” button. You should then see the following message:
 
-### picture 
+![Confirm](https://github.com/poster983/passport/blob/gh-pages/images/stuconf.png?raw=true)
 
 You have now successfully requested a pass! Go to your study hall as usual on the day of your pass and check in with your study hall teacher. They must release you in the Passport system before you will be able to check in at the kiosk in the LC. Once they have indicated you have been released in the system, go to the LC, and at the front desk there will be a few computers set up as kiosks for check in. You will use your student ID to check in, so make sure you know it!
 Once you reach the library, you will enter your student ID on the Student Sign In page and click the green arrow or "enter".
 
-### picture 
+![Kiosk Text Box](https://github.com/poster983/passport/blob/gh-pages/images/kiopre.png?raw=true)
 
 If you have properly followed all the procedures, you will get the following screen:
 
-#picture 
+![Kiosk Confirm](https://github.com/poster983/passport/blob/gh-pages/images/kioconf.png?raw=true)
 
 
 Once you see that screen you may proceed to your destination in the LC. 
