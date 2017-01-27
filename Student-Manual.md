@@ -5,7 +5,7 @@
 
 First, log in to Passport by going to http://www.example.com/passport/. Enter your email address and existing password. If this is the first time you have used Passport this semester, please see the document “Existing Students—Update Account”. If you do not have a Passport account yet, please see the document “New Students—Create an Account.”  
 
-### PICTURE HERE
+![login photo](https://github.com/poster983/passport/blob/gh-pages/images/stuLogin.png?raw=true)
 
  
 Once logged in, choose the department you wish to visit from the first drop down and correctly indicate your reason for coming if requested by the department.   
