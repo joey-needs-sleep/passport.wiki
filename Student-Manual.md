@@ -34,3 +34,25 @@ If you have properly followed all the procedures, you will get the following scr
 Once you see that screen you may proceed to your destination in the LC. 
 
 
+# Update Your Account Settings
+
+***  
+
+*Note that this can be done at any time.  Just open the side-nav by clicking on the sandwich button and then on "My Account".*  
+
+First, log in to Passport by going to http://www.example.com/passport/
+
+##Picture
+
+The next screen might prompt you to update your account. Click “Got It!” after reading the message. 
+
+This modal will only show if the admins have called for you to update your account.
+
+## Picture
+
+Choose your current class in the first dropdown menu.
+
+## Picture
+
+
+
