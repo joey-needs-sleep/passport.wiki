@@ -9,7 +9,8 @@
 
 ***
 
-* "AJAX Error": 1001
+* "AJAX Error": 1001  
+* "Encryption Error": 1002  
 * "unknown error": 1111
 * "wrong credentials": 2401
 * "Database Error": 3001  
