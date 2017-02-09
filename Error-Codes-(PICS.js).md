@@ -22,3 +22,4 @@
 * "Successful Transaction": 7001
 * "Limit Reached": 8001
 * "Nothing Changed": 8002  
+* "Possibly Fatal Transaction": 8003  
